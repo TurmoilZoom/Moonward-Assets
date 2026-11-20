@@ -2,7 +2,9 @@ name: 更新数据并发布
 
 on:
   schedule:
-    # 每周一 03:00 UTC
+    # 每天 02:00 UTC：只运行每日脚本
+    - cron: "0 2 * * *"
+    # 每周一 03:00 UTC：运行全部脚本
     - cron: "0 3 * * 1"
   workflow_dispatch:
   push:
@@ -21,6 +23,9 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    env:
+      # 每日定时只跑轻量的每日脚本；每周定时、手动运行、推送时跑全部
+      FULL_RUN: ${{ github.event_name != 'schedule' || github.event.schedule == '0 3 * * 1' }}
     outputs:
       changed: ${{ steps.commit.outputs.changed }}
     steps:
@@ -31,12 +36,18 @@ jobs:
           python-version: "3.12"
 
       - name: 安装依赖
+        if: env.FULL_RUN == 'true'
         run: |
           sudo apt-get update
           sudo apt-get install -y pngquant
           pip install -r scripts/requirements.txt
 
+      # 每日脚本只用标准库，不需要安装依赖
+      - name: 生成每日资源
+        run: python scripts/build_versions.py
+
       - name: 生成资源
+        if: env.FULL_RUN == 'true'
         run: python scripts/build_beyond.py
 
       # 用内置令牌推送的提交不会再触发工作流，所以发布必须放在同一次运行里

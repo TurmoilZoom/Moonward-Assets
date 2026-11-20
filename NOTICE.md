@@ -10,6 +10,9 @@
 
 - [Snap.Metadata](https://github.com/SnapHutaoRemasteringProject/Snap.Metadata)（Snap.Hutao.Remastered）的 `Genshin/CHS/BeyondItem.json`，许可证如下。
 - [AnimeGameData](https://gitlab.com/Dimbreath/animegamedata2) 的 `BydMaterialExcelConfigData`、`BeyondEmojiExcelConfigData`，用于补全元数据缺失的部分。
+- Snap.Metadata 的 `Genshin/CHS/GachaEvent.json`（同上，MIT），用于整理原神各版本卡池的开始时间。
+- [HoYoLAB](https://www.hoyolab.com/) 各游戏的官方公告（更新说明的发布时间），用于整理与核对各游戏的历史版本时间。
+- [Ennead API](https://api.ennead.cc/mihoyo)（[torikushiii/hoyoverse-api](https://github.com/torikushiii/hoyoverse-api)）的卡池日历，用于追加新版本的开始时间；只调用其公开接口，不包含其代码。
 
 ## 图片来源
 
