@@ -47,6 +47,10 @@
   "source": "hutao",
   "optimized": true
  },
+ "UI_Beyd_Avatar_Boy_ArmAcc_S0204": {
+  "source": "starward",
+  "optimized": true
+ },
  "UI_Beyd_Avatar_Boy_Bottom_P0185": {
   "source": "starward",
   "optimized": true
@@ -311,6 +315,10 @@
   "source": "hutao",
   "optimized": true
  },
+ "UI_Beyd_Avatar_Boy_Bottom_S0204": {
+  "source": "starward",
+  "optimized": true
+ },
  "UI_Beyd_Avatar_Boy_Earwear_S0052": {
   "source": "starward",
   "optimized": true
@@ -463,6 +471,14 @@
   "source": "hutao",
   "optimized": true
  },
+ "UI_Beyd_Avatar_Boy_Face_P0489": {
+  "source": "starward",
+  "optimized": true
+ },
+ "UI_Beyd_Avatar_Boy_Face_P0490": {
+  "source": "starward",
+  "optimized": true
+ },
  "UI_Beyd_Avatar_Boy_Hair_P0112": {
   "source": "starward",
   "optimized": true
@@ -563,6 +579,10 @@
   "source": "hutao",
   "optimized": true
  },
+ "UI_Beyd_Avatar_Boy_Hair_S0204": {
+  "source": "starward",
+  "optimized": true
+ },
  "UI_Beyd_Avatar_Boy_Headwear_S0026": {
   "source": "starward",
   "optimized": true
@@ -643,6 +663,10 @@
   "source": "hutao",
   "optimized": true
  },
+ "UI_Beyd_Avatar_Boy_Headwear_S0204": {
+  "source": "starward",
+  "optimized": true
+ },
  "UI_Beyd_Avatar_Boy_LegAcc_S0039": {
   "source": "starward",
   "optimized": true
@@ -685,6 +709,10 @@
  },
  "UI_Beyd_Avatar_Boy_LegAcc_S0180": {
   "source": "hutao",
+  "optimized": true
+ },
+ "UI_Beyd_Avatar_Boy_LegAcc_S0204": {
+  "source": "starward",
   "optimized": true
  },
  "UI_Beyd_Avatar_Boy_Shoe_P0079": {
@@ -925,6 +953,10 @@
  },
  "UI_Beyd_Avatar_Boy_Shoe_S0194": {
   "source": "hutao",
+  "optimized": true
+ },
+ "UI_Beyd_Avatar_Boy_Shoe_S0204": {
+  "source": "starward",
   "optimized": true
  },
  "UI_Beyd_Avatar_Boy_Suit_S0001": {
@@ -1367,6 +1399,10 @@
   "source": "starward",
   "optimized": true
  },
+ "UI_Beyd_Avatar_Boy_Suit_S0153": {
+  "source": "starward",
+  "optimized": true
+ },
  "UI_Beyd_Avatar_Boy_Suit_S0154": {
   "source": "hutao",
   "optimized": true
@@ -1488,6 +1524,54 @@
   "optimized": true
  },
  "UI_Beyd_Avatar_Boy_Suit_S0200": {
+  "source": "starward",
+  "optimized": true
+ },
+ "UI_Beyd_Avatar_Boy_Suit_S0201": {
+  "source": "starward",
+  "optimized": true
+ },
+ "UI_Beyd_Avatar_Boy_Suit_S0202": {
+  "source": "starward",
+  "optimized": true
+ },
+ "UI_Beyd_Avatar_Boy_Suit_S0203": {
+  "source": "starward",
+  "optimized": true
+ },
+ "UI_Beyd_Avatar_Boy_Suit_S0204": {
+  "source": "starward",
+  "optimized": true
+ },
+ "UI_Beyd_Avatar_Boy_Suit_S0205": {
+  "source": "starward",
+  "optimized": true
+ },
+ "UI_Beyd_Avatar_Boy_Suit_S0206": {
+  "source": "starward",
+  "optimized": true
+ },
+ "UI_Beyd_Avatar_Boy_Suit_S0207": {
+  "source": "starward",
+  "optimized": true
+ },
+ "UI_Beyd_Avatar_Boy_Suit_S0208": {
+  "source": "starward",
+  "optimized": true
+ },
+ "UI_Beyd_Avatar_Boy_Suit_S0209": {
+  "source": "starward",
+  "optimized": true
+ },
+ "UI_Beyd_Avatar_Boy_Suit_S0210": {
+  "source": "starward",
+  "optimized": true
+ },
+ "UI_Beyd_Avatar_Boy_Suit_S0211": {
+  "source": "starward",
+  "optimized": true
+ },
+ "UI_Beyd_Avatar_Boy_Suit_S0212": {
   "source": "starward",
   "optimized": true
  },
@@ -1811,6 +1895,10 @@
   "source": "hutao",
   "optimized": true
  },
+ "UI_Beyd_Avatar_Boy_Top_S0204": {
+  "source": "starward",
+  "optimized": true
+ },
  "UI_Beyd_Avatar_Boy_WaistAcc_S0072": {
   "source": "starward",
   "optimized": true
@@ -1869,6 +1957,10 @@
  },
  "UI_Beyd_Avatar_Girl_ArmAcc_S0182": {
   "source": "hutao",
+  "optimized": true
+ },
+ "UI_Beyd_Avatar_Girl_ArmAcc_S0204": {
+  "source": "starward",
   "optimized": true
  },
  "UI_Beyd_Avatar_Girl_Backwear_P0296": {
@@ -2109,6 +2201,10 @@
  },
  "UI_Beyd_Avatar_Girl_Bottom_S0194": {
   "source": "hutao",
+  "optimized": true
+ },
+ "UI_Beyd_Avatar_Girl_Bottom_S0204": {
+  "source": "starward",
   "optimized": true
  },
  "UI_Beyd_Avatar_Girl_Earwear_S0052": {
@@ -2591,6 +2687,22 @@
   "source": "hutao",
   "optimized": true
  },
+ "UI_Beyd_Avatar_Girl_Eyebrow_P0485": {
+  "source": "starward",
+  "optimized": true
+ },
+ "UI_Beyd_Avatar_Girl_Eyebrow_P0486": {
+  "source": "starward",
+  "optimized": true
+ },
+ "UI_Beyd_Avatar_Girl_Eyebrow_P0487": {
+  "source": "starward",
+  "optimized": true
+ },
+ "UI_Beyd_Avatar_Girl_Eyebrow_P0488": {
+  "source": "starward",
+  "optimized": true
+ },
  "UI_Beyd_Avatar_Girl_Eyebrow_P0496": {
   "source": "hutao",
   "optimized": true
@@ -2605,6 +2717,10 @@
  },
  "UI_Beyd_Avatar_Girl_Eyebrow_P0499": {
   "source": "hutao",
+  "optimized": true
+ },
+ "UI_Beyd_Avatar_Girl_Eyebrow_P0530": {
+  "source": "starward",
   "optimized": true
  },
  "UI_Beyd_Avatar_Girl_Eyewear_P0451": {
@@ -2751,6 +2867,18 @@
   "source": "hutao",
   "optimized": true
  },
+ "UI_Beyd_Avatar_Girl_Face_P0489": {
+  "source": "starward",
+  "optimized": true
+ },
+ "UI_Beyd_Avatar_Girl_Face_P0490": {
+  "source": "starward",
+  "optimized": true
+ },
+ "UI_Beyd_Avatar_Girl_Face_P0531": {
+  "source": "starward",
+  "optimized": true
+ },
  "UI_Beyd_Avatar_Girl_FacialMakeup_P0025": {
   "source": "starward",
   "optimized": true
@@ -2859,6 +2987,10 @@
   "source": "hutao",
   "optimized": true
  },
+ "UI_Beyd_Avatar_Girl_FacialMakeup_P0533": {
+  "source": "starward",
+  "optimized": true
+ },
  "UI_Beyd_Avatar_Girl_Hair_P0112": {
   "source": "starward",
   "optimized": true
@@ -2959,6 +3091,10 @@
   "source": "hutao",
   "optimized": true
  },
+ "UI_Beyd_Avatar_Girl_Hair_S0204": {
+  "source": "starward",
+  "optimized": true
+ },
  "UI_Beyd_Avatar_Girl_Headwear_P0282": {
   "source": "starward",
   "optimized": true
@@ -3005,6 +3141,10 @@
  },
  "UI_Beyd_Avatar_Girl_Headwear_P0512": {
   "source": "hutao",
+  "optimized": true
+ },
+ "UI_Beyd_Avatar_Girl_Headwear_P0527": {
+  "source": "starward",
   "optimized": true
  },
  "UI_Beyd_Avatar_Girl_Headwear_S0026": {
@@ -3091,6 +3231,10 @@
   "source": "hutao",
   "optimized": true
  },
+ "UI_Beyd_Avatar_Girl_Headwear_S0204": {
+  "source": "starward",
+  "optimized": true
+ },
  "UI_Beyd_Avatar_Girl_LegAcc_S0031": {
   "source": "starward",
   "optimized": true
@@ -3163,6 +3307,10 @@
   "source": "hutao",
   "optimized": true
  },
+ "UI_Beyd_Avatar_Girl_LegAcc_S0204": {
+  "source": "starward",
+  "optimized": true
+ },
  "UI_Beyd_Avatar_Girl_Lipstick_P0025": {
   "source": "starward",
   "optimized": true
@@ -3205,6 +3353,14 @@
  },
  "UI_Beyd_Avatar_Girl_Lipstick_P0476": {
   "source": "hutao",
+  "optimized": true
+ },
+ "UI_Beyd_Avatar_Girl_Mask_P0528": {
+  "source": "starward",
+  "optimized": true
+ },
+ "UI_Beyd_Avatar_Girl_Mask_P0546": {
+  "source": "starward",
   "optimized": true
  },
  "UI_Beyd_Avatar_Girl_Neckwear_S0026": {
@@ -3439,12 +3595,24 @@
   "source": "hutao",
   "optimized": true
  },
+ "UI_Beyd_Avatar_Girl_Pupil_P0491": {
+  "source": "starward",
+  "optimized": true
+ },
+ "UI_Beyd_Avatar_Girl_Pupil_P0492": {
+  "source": "starward",
+  "optimized": true
+ },
  "UI_Beyd_Avatar_Girl_Pupil_P0494": {
   "source": "hutao",
   "optimized": true
  },
  "UI_Beyd_Avatar_Girl_Pupil_P0495": {
   "source": "hutao",
+  "optimized": true
+ },
+ "UI_Beyd_Avatar_Girl_Pupil_P0532": {
+  "source": "starward",
   "optimized": true
  },
  "UI_Beyd_Avatar_Girl_Shoe_P0079": {
@@ -3685,6 +3853,10 @@
  },
  "UI_Beyd_Avatar_Girl_Shoe_S0194": {
   "source": "hutao",
+  "optimized": true
+ },
+ "UI_Beyd_Avatar_Girl_Shoe_S0204": {
+  "source": "starward",
   "optimized": true
  },
  "UI_Beyd_Avatar_Girl_SkinTone_P0151": {
@@ -4183,6 +4355,10 @@
   "source": "starward",
   "optimized": true
  },
+ "UI_Beyd_Avatar_Girl_Suit_S0153": {
+  "source": "starward",
+  "optimized": true
+ },
  "UI_Beyd_Avatar_Girl_Suit_S0154": {
   "source": "hutao",
   "optimized": true
@@ -4304,6 +4480,54 @@
   "optimized": true
  },
  "UI_Beyd_Avatar_Girl_Suit_S0200": {
+  "source": "starward",
+  "optimized": true
+ },
+ "UI_Beyd_Avatar_Girl_Suit_S0201": {
+  "source": "starward",
+  "optimized": true
+ },
+ "UI_Beyd_Avatar_Girl_Suit_S0202": {
+  "source": "starward",
+  "optimized": true
+ },
+ "UI_Beyd_Avatar_Girl_Suit_S0203": {
+  "source": "starward",
+  "optimized": true
+ },
+ "UI_Beyd_Avatar_Girl_Suit_S0204": {
+  "source": "starward",
+  "optimized": true
+ },
+ "UI_Beyd_Avatar_Girl_Suit_S0205": {
+  "source": "starward",
+  "optimized": true
+ },
+ "UI_Beyd_Avatar_Girl_Suit_S0206": {
+  "source": "starward",
+  "optimized": true
+ },
+ "UI_Beyd_Avatar_Girl_Suit_S0207": {
+  "source": "starward",
+  "optimized": true
+ },
+ "UI_Beyd_Avatar_Girl_Suit_S0208": {
+  "source": "starward",
+  "optimized": true
+ },
+ "UI_Beyd_Avatar_Girl_Suit_S0209": {
+  "source": "starward",
+  "optimized": true
+ },
+ "UI_Beyd_Avatar_Girl_Suit_S0210": {
+  "source": "starward",
+  "optimized": true
+ },
+ "UI_Beyd_Avatar_Girl_Suit_S0211": {
+  "source": "starward",
+  "optimized": true
+ },
+ "UI_Beyd_Avatar_Girl_Suit_S0212": {
   "source": "starward",
   "optimized": true
  },
@@ -4627,6 +4851,10 @@
   "source": "hutao",
   "optimized": true
  },
+ "UI_Beyd_Avatar_Girl_Top_S0204": {
+  "source": "starward",
+  "optimized": true
+ },
  "UI_Beyd_Avatar_Girl_WaistAcc_P0448": {
   "source": "starward",
   "optimized": true
@@ -4887,6 +5115,10 @@
   "source": "hutao",
   "optimized": true
  },
+ "UI_Beyd_Avatar_Optional_Suit_S0172": {
+  "source": "starward",
+  "optimized": true
+ },
  "UI_Beyd_Avatar_Optional_Suit_S0173": {
   "source": "hutao",
   "optimized": true
@@ -4939,6 +5171,30 @@
   "source": "starward",
   "optimized": true
  },
+ "UI_Beyd_Avatar_Optional_Suit_S0203": {
+  "source": "starward",
+  "optimized": true
+ },
+ "UI_Beyd_Avatar_Optional_Suit_S0206": {
+  "source": "starward",
+  "optimized": true
+ },
+ "UI_Beyd_Avatar_Optional_Suit_S0209": {
+  "source": "starward",
+  "optimized": true
+ },
+ "UI_Beyd_Avatar_Optional_Suit_S0210": {
+  "source": "starward",
+  "optimized": true
+ },
+ "UI_Beyd_Avatar_Optional_Suit_S0211": {
+  "source": "starward",
+  "optimized": true
+ },
+ "UI_Beyd_Avatar_Optional_Suit_S0212": {
+  "source": "starward",
+  "optimized": true
+ },
  "UI_Beyd_HallThemeIcon_Drxg": {
   "source": "starward",
   "optimized": true
@@ -4957,6 +5213,10 @@
  },
  "UI_Beyd_HallThemeIcon_Msqy": {
   "source": "nanoka",
+  "optimized": true
+ },
+ "UI_Beyd_HallThemeIcon_Myqp": {
+  "source": "starward",
   "optimized": true
  },
  "UI_Beyd_HallThemeIcon_Wsqh": {
@@ -5435,6 +5695,10 @@
   "source": "starward",
   "optimized": true
  },
+ "UI_UGC_Emoji_Rare_21": {
+  "source": "starward",
+  "optimized": true
+ },
  "UI_UGC_Emoji_S0003_Boy_01": {
   "source": "hutao",
   "optimized": true
@@ -5513,6 +5777,14 @@
  },
  "UI_UGC_Emoji_S0166_Girl_01": {
   "source": "hutao",
+  "optimized": true
+ },
+ "UI_UGC_Emoji_S0202_Boy_01": {
+  "source": "starward",
+  "optimized": true
+ },
+ "UI_UGC_Emoji_S0202_Girl_01": {
+  "source": "starward",
   "optimized": true
  },
  "UI_UGC_Emoji_SuperRare_01": {
@@ -5643,6 +5915,18 @@
   "source": "starward",
   "optimized": true
  },
+ "UI_UGC_Emoji_SuperRare_33": {
+  "source": "starward",
+  "optimized": true
+ },
+ "UI_UGC_Emoji_SuperRare_34": {
+  "source": "starward",
+  "optimized": true
+ },
+ "UI_UGC_Emoji_SuperRare_35": {
+  "source": "starward",
+  "optimized": true
+ },
  "UI_UGC_Transfer_BP_SuperRare_S0003": {
   "source": "hutao",
   "optimized": true
@@ -5681,6 +5965,10 @@
  },
  "UI_UGC_Transfer_BP_SuperRare_S0166": {
   "source": "hutao",
+  "optimized": true
+ },
+ "UI_UGC_Transfer_BP_SuperRare_S0202": {
+  "source": "starward",
   "optimized": true
  },
  "UI_UGC_Transfer_Transfer_Common_Basic_01": {
