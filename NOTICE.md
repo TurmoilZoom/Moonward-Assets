@@ -8,8 +8,8 @@
 
 ## 数据
 
-- [Snap.Metadata](https://github.com/SnapHutaoRemasteringProject/Snap.Metadata)（Snap.Hutao.Remastered）的 `Genshin/CHS/BeyondItem.json`，许可证如下。
-- [AnimeGameData](https://gitlab.com/Dimbreath/animegamedata2) 的 `BydMaterialExcelConfigData`、`BeyondEmojiExcelConfigData`，用于补全元数据缺失的部分。
+- [AnimeGameData](https://gitlab.com/Dimbreath/animegamedata2) 的 `BydMaterialExcelConfigData`、`BeyondEmojiExcelConfigData`、`BeyondCostumeDrawingExcelConfigData`，用于追加新物品。
+- Snap.Metadata（Snap.Hutao.Remastered，原仓库 `SnapHutaoRemasteringProject/Snap.Metadata` 已不可用）的 `Genshin/CHS/BeyondItem.json`，许可证如下：截至 2026-12-21 的物品数据由它整理而来；之后只从 [wangdage12/Snap.Metadata](https://github.com/wangdage12/Snap.Metadata) 镜像补充缺少的名称与图片名。
 - Snap.Metadata 的 `Genshin/CHS/GachaEvent.json`（同上，MIT），用于整理原神各版本卡池的开始时间。
 - [HoYoLAB](https://www.hoyolab.com/) 各游戏的官方公告（更新说明的发布时间），用于整理与核对各游戏的历史版本时间。
 - [Ennead API](https://api.ennead.cc/mihoyo)（[torikushiii/hoyoverse-api](https://github.com/torikushiii/hoyoverse-api)）的卡池日历，用于追加新版本的开始时间；只调用其公开接口，不包含其代码。
@@ -19,8 +19,9 @@
 按顺序尝试，实际来源记录在 `data/` 清单的 `source` 字段：
 
 1. `starward`：[Starward](https://github.com/Scighost/Starward) 的静态资源站
-2. `hutao`：Snap.Hutao.Remastered 的静态资源站
-3. `nanoka`：[Nanoka](https://nanoka.cc/)
+2. `nanoka`：[Nanoka](https://nanoka.cc/)
+
+清单里来源为 `hutao` 的图片取自 Snap.Hutao.Remastered 的静态资源站，该来源已停用。
 
 ---
 
