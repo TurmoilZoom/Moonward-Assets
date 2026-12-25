@@ -28,6 +28,7 @@ jobs:
       FULL_RUN: ${{ github.event_name != 'schedule' || github.event.schedule == '0 3 * * 1' }}
     outputs:
       changed: ${{ steps.commit.outputs.changed }}
+      failed: ${{ steps.daily.outcome == 'failure' || steps.deps.outcome == 'failure' || steps.full.outcome == 'failure' }}
     steps:
       - uses: actions/checkout@v7
 
@@ -35,19 +36,28 @@ jobs:
         with:
           python-version: "3.12"
 
+      # 生成步骤出错时继续往下走，让其他资源照常提交和发布，最后由 report 任务把这次运行标为失败。
+      # 脚本出错时，已经写入的文件都是完整的，可以直接提交。
+
+      # 每日脚本只用标准库，不需要安装依赖
+      - name: 生成每日资源
+        id: daily
+        continue-on-error: true
+        run: python scripts/build_versions.py
+
       - name: 安装依赖
+        id: deps
         if: env.FULL_RUN == 'true'
+        continue-on-error: true
         run: |
           sudo apt-get update
           sudo apt-get install -y pngquant
           pip install -r scripts/requirements.txt
 
-      # 每日脚本只用标准库，不需要安装依赖
-      - name: 生成每日资源
-        run: python scripts/build_versions.py
-
       - name: 生成资源
-        if: env.FULL_RUN == 'true'
+        id: full
+        if: env.FULL_RUN == 'true' && steps.deps.outcome == 'success'
+        continue-on-error: true
         run: python scripts/build_beyond.py
 
       # 用内置令牌推送的提交不会再触发工作流，所以发布必须放在同一次运行里
@@ -85,3 +95,14 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v5
+
+  report:
+    needs: build
+    if: needs.build.outputs.failed == 'true'
+    runs-on: ubuntu-latest
+    permissions: {}
+    steps:
+      - name: 有资源生成失败
+        run: |
+          echo "::error::有资源生成失败，其余资源已照常处理，详见 build 任务的日志"
+          exit 1
