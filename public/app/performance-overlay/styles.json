@@ -1,0 +1,120 @@
+{
+  "styles": [
+    {
+      "id": "Midnight",
+      "names": {
+        "en-US": "Midnight",
+        "zh-CN": "午夜",
+        "zh-TW": "午夜",
+        "zh-HK": "午夜",
+        "ja-JP": "ミッドナイト",
+        "ko-KR": "미드나이트",
+        "de-DE": "Mitternacht",
+        "es-ES": "Medianoche",
+        "it-IT": "Mezzanotte",
+        "ru-RU": "Полночь",
+        "th-TH": "เที่ยงคืน",
+        "vi-VN": "Nửa đêm"
+      },
+      "style": {
+        "version": 1,
+        "name": "Midnight",
+        "layout": "rows",
+        "labelWeight": 600,
+        "valueWeight": 600,
+        "backgroundColor": "#0B1026",
+        "backgroundOpacity": 92,
+        "borderColor": "#805C6BC0",
+        "borderWidth": 1,
+        "cornerRadius": 0.6,
+        "itemSpacing": 0.8,
+        "lineSpacing": 0.15,
+        "valueColor": "#F2F5FF",
+        "gpuColor": "#8FB4FF",
+        "cpuColor": "#C6A8FF",
+        "memoryColor": "#FFD98A"
+      }
+    },
+    {
+      "id": "Coral",
+      "names": {
+        "en-US": "Coral",
+        "zh-CN": "珊瑚",
+        "zh-TW": "珊瑚",
+        "zh-HK": "珊瑚",
+        "ja-JP": "コーラル",
+        "ko-KR": "코랄",
+        "de-DE": "Koralle",
+        "es-ES": "Coral",
+        "it-IT": "Corallo",
+        "ru-RU": "Коралл",
+        "th-TH": "ปะการัง",
+        "vi-VN": "San hô"
+      },
+      "style": {
+        "version": 1,
+        "name": "Coral",
+        "layout": "tiles",
+        "indicator": "bar",
+        "columns": 3,
+        "labelScale": 0.85,
+        "valueScale": 1.2,
+        "valueWeight": 600,
+        "backgroundColor": "#FFF5F1",
+        "backgroundOpacity": 92,
+        "paddingX": 0.4,
+        "paddingY": 0.4,
+        "itemSpacing": 0.4,
+        "lineSpacing": 0.4,
+        "tileColor": "#FFE1D8",
+        "trackColor": "#FFC4B5",
+        "labelColor": "#9A3B26",
+        "valueColor": "#4A1A10",
+        "gpuColor": "#F0654A",
+        "cpuColor": "#D9487D",
+        "memoryColor": "#1F9A95",
+        "warningColor": "#8A5000",
+        "criticalColor": "#B3261E"
+      }
+    },
+    {
+      "id": "Matcha",
+      "names": {
+        "en-US": "Matcha",
+        "zh-CN": "抹茶",
+        "zh-TW": "抹茶",
+        "zh-HK": "抹茶",
+        "ja-JP": "抹茶",
+        "ko-KR": "말차",
+        "de-DE": "Matcha",
+        "es-ES": "Matcha",
+        "it-IT": "Matcha",
+        "ru-RU": "Матча",
+        "th-TH": "มัทฉะ",
+        "vi-VN": "Trà xanh matcha"
+      },
+      "style": {
+        "version": 1,
+        "name": "Matcha",
+        "layout": "list",
+        "indicator": "graph",
+        "valueWeight": 600,
+        "backgroundColor": "#F3F6E4",
+        "backgroundOpacity": 92,
+        "borderColor": "#8096AD5E",
+        "borderWidth": 1,
+        "cornerRadius": 0.6,
+        "itemSpacing": 1,
+        "lineSpacing": 0.2,
+        "trackColor": "#DFE7C3",
+        "labelColor": "#55692A",
+        "valueColor": "#28330F",
+        "gpuColor": "#6E9B2F",
+        "cpuColor": "#A9782F",
+        "memoryColor": "#3E8F6B",
+        "warningColor": "#8A5000",
+        "criticalColor": "#B3261E"
+      }
+    }
+  ]
+}
