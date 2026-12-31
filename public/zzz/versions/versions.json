@@ -88,6 +88,11 @@
       "version": "3.4",
       "start": "2026-12-02T09:00:00+08:00",
       "source": "ennead"
+    },
+    {
+      "version": "3.5",
+      "start": "2027-01-13T09:00:00+08:00",
+      "source": "ennead"
     }
   ]
 }
